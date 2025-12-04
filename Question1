@@ -1,0 +1,9 @@
+1. Create a new branch first_branch. 
+2. Create file new_file.txt.  
+3. Add your changes and commit.
+4. Create first line "Added first line"  
+5. Add your changes and commit.
+6. Create second line under first line "Added second line"  
+5. Add and commit in one line. 
+6. Push your changes to main/master.
+5. Checkout to the main/master and merge changes. 
